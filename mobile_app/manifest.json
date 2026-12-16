@@ -3,289 +3,303 @@
   "cues": [
     {
       "id": 1,
-      "satellite": "ISIS 1",
-      "spot_score_pct": 63.9,
-      "transcript": "From Carlow Town Centre, look East low near the horizon for ISIS 1 with a 63.9 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 2,
-      "satellite": "ISIS 1",
-      "spot_score_pct": 87.0,
-      "transcript": "From Carlow Town Centre, look Southeast low near the horizon for ISIS 1 with a 87.0 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 3,
-      "satellite": "ISIS 1",
-      "spot_score_pct": 91.2,
-      "transcript": "From Carlow Town Centre, look South low near the horizon for ISIS 1 with a 91.2 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 4,
-      "satellite": "SL-8 R/B",
-      "spot_score_pct": 81.4,
-      "transcript": "From Carlow Town Centre, look North low near the horizon for SL-8 R/B with a 81.4 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 5,
-      "satellite": "ISIS 1",
-      "spot_score_pct": 65.3,
-      "transcript": "From Carlow Town Centre, look West low near the horizon for ISIS 1 with a 65.3 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 6,
-      "satellite": "SL-14 R/B",
-      "spot_score_pct": 77.9,
-      "transcript": "From Carlow Town Centre, look South low near the horizon for SL-14 R/B with a 77.9 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 7,
-      "satellite": "SL-8 R/B",
-      "spot_score_pct": 77.2,
-      "transcript": "From Carlow Town Centre, look Northwest low near the horizon for SL-8 R/B with a 77.2 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 8,
-      "satellite": "SL-3 R/B",
-      "spot_score_pct": 98.5,
-      "transcript": "From Carlow Town Centre, look North low near the horizon for SL-3 R/B with a 98.5 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 9,
-      "satellite": "SL-8 R/B",
-      "spot_score_pct": 60.4,
-      "transcript": "From Carlow Town Centre, look Southeast low near the horizon for SL-8 R/B with a 60.4 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 10,
-      "satellite": "SL-14 R/B",
-      "spot_score_pct": 56.2,
-      "transcript": "From Carlow Town Centre, look West low near the horizon for SL-14 R/B with a 56.2 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 11,
-      "satellite": "SL-8 R/B",
-      "spot_score_pct": 72.3,
-      "transcript": "From Carlow Town Centre, look North low near the horizon for SL-8 R/B with a 72.3 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 12,
-      "satellite": "SEASAT 1",
-      "spot_score_pct": 72.3,
-      "transcript": "From Carlow Town Centre, look Northeast low near the horizon for SEASAT 1 with a 72.3 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 13,
-      "satellite": "SL-3 R/B",
-      "spot_score_pct": 75.8,
-      "transcript": "From Carlow Town Centre, look Northeast low near the horizon for SL-3 R/B with a 75.8 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 14,
-      "satellite": "SL-3 R/B",
-      "spot_score_pct": 71.6,
-      "transcript": "From Carlow Town Centre, look South low near the horizon for SL-3 R/B with a 71.6 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 15,
-      "satellite": "SL-14 R/B",
-      "spot_score_pct": 91.2,
-      "transcript": "From Carlow Town Centre, look South low near the horizon for SL-14 R/B with a 91.2 percent chance of spotting it.",
-      "audio_file": null
-    },
-    {
-      "id": 16,
       "satellite": "SEASAT 1",
       "spot_score_pct": 98.5,
       "transcript": "From Carlow Town Centre, look Southeast low near the horizon for SEASAT 1 with a 98.5 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 17,
+      "id": 2,
       "satellite": "SL-12 R/B(2)",
       "spot_score_pct": 59.7,
       "transcript": "From Carlow Town Centre, look North low near the horizon for SL-12 R/B(2) with a 59.7 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 18,
+      "id": 3,
       "satellite": "SL-3 R/B",
       "spot_score_pct": 62.5,
       "transcript": "From Carlow Town Centre, look Northwest low near the horizon for SL-3 R/B with a 62.5 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 19,
+      "id": 4,
       "satellite": "ISIS 1",
       "spot_score_pct": 65.3,
       "transcript": "From Carlow Town Centre, look North low near the horizon for ISIS 1 with a 65.3 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 20,
+      "id": 5,
       "satellite": "SL-8 R/B",
       "spot_score_pct": 98.5,
       "transcript": "From Carlow Town Centre, look Northwest low near the horizon for SL-8 R/B with a 98.5 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 21,
+      "id": 6,
       "satellite": "SL-3 R/B",
       "spot_score_pct": 58.3,
       "transcript": "From Carlow Town Centre, look Northeast low near the horizon for SL-3 R/B with a 58.3 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 22,
+      "id": 7,
       "satellite": "SL-14 R/B",
       "spot_score_pct": 65.3,
       "transcript": "From Carlow Town Centre, look North low near the horizon for SL-14 R/B with a 65.3 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 23,
+      "id": 8,
       "satellite": "AJISAI (EGS)",
       "spot_score_pct": 73.7,
       "transcript": "From Carlow Town Centre, look Southwest low near the horizon for AJISAI (EGS) with a 73.7 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 24,
+      "id": 9,
       "satellite": "COSMOS 1536",
       "spot_score_pct": 70.9,
       "transcript": "From Carlow Town Centre, look North low near the horizon for COSMOS 1536 with a 70.9 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 25,
+      "id": 10,
       "satellite": "SL-3 R/B",
       "spot_score_pct": 73.0,
       "transcript": "From Carlow Town Centre, look Southeast low near the horizon for SL-3 R/B with a 73.0 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 26,
+      "id": 11,
       "satellite": "THOR AGENA D R/B",
       "spot_score_pct": 66.7,
       "transcript": "From Carlow Town Centre, look Southeast low near the horizon for THOR AGENA D R/B with a 66.7 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 27,
+      "id": 12,
       "satellite": "SL-14 R/B",
       "spot_score_pct": 80.7,
       "transcript": "From Carlow Town Centre, look North low near the horizon for SL-14 R/B with a 80.7 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 28,
+      "id": 13,
       "satellite": "SL-14 R/B",
       "spot_score_pct": 76.5,
       "transcript": "From Carlow Town Centre, look Northwest low near the horizon for SL-14 R/B with a 76.5 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 29,
+      "id": 14,
       "satellite": "SL-14 R/B",
       "spot_score_pct": 98.5,
       "transcript": "From Carlow Town Centre, look South low near the horizon for SL-14 R/B with a 98.5 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 30,
+      "id": 15,
       "satellite": "SEASAT 1",
       "spot_score_pct": 55.5,
       "transcript": "From Carlow Town Centre, look West low near the horizon for SEASAT 1 with a 55.5 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 31,
+      "id": 16,
       "satellite": "SL-3 R/B",
       "spot_score_pct": 92.6,
       "transcript": "From Carlow Town Centre, look Northwest low near the horizon for SL-3 R/B with a 92.6 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 32,
+      "id": 17,
       "satellite": "SL-12 R/B(2)",
       "spot_score_pct": 96.8,
       "transcript": "From Carlow Town Centre, look Northwest low near the horizon for SL-12 R/B(2) with a 96.8 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 33,
+      "id": 18,
       "satellite": "SL-3 R/B",
       "spot_score_pct": 78.6,
       "transcript": "From Carlow Town Centre, look Northwest low near the horizon for SL-3 R/B with a 78.6 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 34,
+      "id": 19,
       "satellite": "SL-8 R/B",
       "spot_score_pct": 55.5,
       "transcript": "From Carlow Town Centre, look West low near the horizon for SL-8 R/B with a 55.5 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 35,
+      "id": 20,
       "satellite": "SL-14 R/B",
       "spot_score_pct": 68.1,
       "transcript": "From Carlow Town Centre, look Northwest low near the horizon for SL-14 R/B with a 68.1 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 36,
+      "id": 21,
       "satellite": "COSMOS 1536",
       "spot_score_pct": 59.0,
       "transcript": "From Carlow Town Centre, look Northwest low near the horizon for COSMOS 1536 with a 59.0 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 37,
+      "id": 22,
       "satellite": "SL-3 R/B",
       "spot_score_pct": 56.9,
       "transcript": "From Carlow Town Centre, look Southwest low near the horizon for SL-3 R/B with a 56.9 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 38,
+      "id": 23,
       "satellite": "THOR AGENA D R/B",
       "spot_score_pct": 80.7,
       "transcript": "From Carlow Town Centre, look South low near the horizon for THOR AGENA D R/B with a 80.7 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 39,
+      "id": 24,
       "satellite": "SL-14 R/B",
       "spot_score_pct": 59.0,
       "transcript": "From Carlow Town Centre, look Northwest low near the horizon for SL-14 R/B with a 59.0 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 40,
+      "id": 25,
       "satellite": "AJISAI (EGS)",
       "spot_score_pct": 94.0,
       "transcript": "From Carlow Town Centre, look Southwest low near the horizon for AJISAI (EGS) with a 94.0 percent chance of spotting it.",
       "audio_file": null
     },
     {
-      "id": 41,
+      "id": 26,
       "satellite": "SL-12 R/B(2)",
       "spot_score_pct": 60.4,
       "transcript": "From Carlow Town Centre, look Northwest low near the horizon for SL-12 R/B(2) with a 60.4 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 27,
+      "satellite": "ISIS 1",
+      "spot_score_pct": 59.7,
+      "transcript": "From Carlow Town Centre, look East low near the horizon for ISIS 1 with a 59.7 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 28,
+      "satellite": "ISIS 1",
+      "spot_score_pct": 79.3,
+      "transcript": "From Carlow Town Centre, look Southeast low near the horizon for ISIS 1 with a 79.3 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 29,
+      "satellite": "ISIS 1",
+      "spot_score_pct": 98.5,
+      "transcript": "From Carlow Town Centre, look South low near the horizon for ISIS 1 with a 98.5 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 30,
+      "satellite": "SL-8 R/B",
+      "spot_score_pct": 70.9,
+      "transcript": "From Carlow Town Centre, look North low near the horizon for SL-8 R/B with a 70.9 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 31,
+      "satellite": "ISIS 1",
+      "spot_score_pct": 70.9,
+      "transcript": "From Carlow Town Centre, look Southwest low near the horizon for ISIS 1 with a 70.9 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 32,
+      "satellite": "SL-8 R/B",
+      "spot_score_pct": 93.3,
+      "transcript": "From Carlow Town Centre, look Northwest low near the horizon for SL-8 R/B with a 93.3 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 33,
+      "satellite": "SL-3 R/B",
+      "spot_score_pct": 64.6,
+      "transcript": "From Carlow Town Centre, look North low near the horizon for SL-3 R/B with a 64.6 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 34,
+      "satellite": "SEASAT 1",
+      "spot_score_pct": 56.9,
+      "transcript": "From Carlow Town Centre, look East low near the horizon for SEASAT 1 with a 56.9 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 35,
+      "satellite": "SL-14 R/B",
+      "spot_score_pct": 60.4,
+      "transcript": "From Carlow Town Centre, look Southeast low near the horizon for SL-14 R/B with a 60.4 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 36,
+      "satellite": "SL-14 R/B",
+      "spot_score_pct": 98.5,
+      "transcript": "From Carlow Town Centre, look South low near the horizon for SL-14 R/B with a 98.5 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 37,
+      "satellite": "SL-3 R/B",
+      "spot_score_pct": 56.9,
+      "transcript": "From Carlow Town Centre, look Northeast low near the horizon for SL-3 R/B with a 56.9 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 38,
+      "satellite": "SL-8 R/B",
+      "spot_score_pct": 66.7,
+      "transcript": "From Carlow Town Centre, look North low near the horizon for SL-8 R/B with a 66.7 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 39,
+      "satellite": "SL-3 R/B",
+      "spot_score_pct": 64.6,
+      "transcript": "From Carlow Town Centre, look Southeast low near the horizon for SL-3 R/B with a 64.6 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 40,
+      "satellite": "SL-8 R/B",
+      "spot_score_pct": 56.2,
+      "transcript": "From Carlow Town Centre, look West low near the horizon for SL-8 R/B with a 56.2 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 41,
+      "satellite": "SL-3 R/B",
+      "spot_score_pct": 58.3,
+      "transcript": "From Carlow Town Centre, look Northwest low near the horizon for SL-3 R/B with a 58.3 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 42,
+      "satellite": "COSMOS 1536",
+      "spot_score_pct": 98.5,
+      "transcript": "From Carlow Town Centre, look South low near the horizon for COSMOS 1536 with a 98.5 percent chance of spotting it.",
+      "audio_file": null
+    },
+    {
+      "id": 43,
+      "satellite": "THOR AGENA D R/B",
+      "spot_score_pct": 66.7,
+      "transcript": "From Carlow Town Centre, look Northeast low near the horizon for THOR AGENA D R/B with a 66.7 percent chance of spotting it.",
       "audio_file": null
     }
   ]
